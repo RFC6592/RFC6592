@@ -1,5 +1,3 @@
-## Hi👋
-
 I’m a cybersecurity professional focused on penetration testing, web application security, vulnerability research, threat hunting, and security monitoring.
 I publish technical research, security write-ups, penetration testing findings, and personal projects on this blog under the alias im0s / RFC6592.
 
