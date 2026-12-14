@@ -1,5 +1,4 @@
-I’m a Cyber Security Consultant - Penetration Tester focused on penetration testing, web application security, vulnerability research, threat hunting, and security monitoring.
-I publish technical research, security write-ups, penetration testing findings, and personal projects on this blog under the alias im0s / RFC6592.
+I'm a Cybersecurity Consultant focused on penetration testing, covering web applications, Active Directory, mobile platforms, and cloud environments. My work also includes EDR/AV evasion research and reverse engineering. I publish technical write-ups under the alias im0s / RFC6592.
 
 Find me online 📌
 
