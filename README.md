@@ -1,5 +1,7 @@
 I'm a Cybersecurity Consultant focused on penetration testing, covering web applications, Active Directory, mobile platforms, and cloud environments. My work also includes EDR/AV evasion research and reverse engineering. I publish technical write-ups under the alias im0s / RFC6592.
 
+Working toward OSCP/OSED...
+
 Find me online 📌
 
     Website: https://im0s.com
